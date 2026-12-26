@@ -1,218 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FixItFast — Home Repair &amp; Maintenance App</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --border: #334155;
-      --primary: #2563eb;
-      --primary-hover: #1d4ed8;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-      padding: 2rem 1rem 4rem;
-    }
-    .container {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-    header {
-      text-align: center;
-      padding: 2.5rem 1rem 2rem;
-    }
-    .badge {
-      display: inline-block;
-      background: rgba(37, 99, 235, 0.2);
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 999px;
-      padding: 0.25rem 0.9rem;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 1rem;
-    }
-    h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.75rem;
-    }
-    .subtitle {
-      color: var(--muted);
-      font-size: 1.1rem;
-      max-width: 580px;
-      margin: 0 auto 1.75rem;
-    }
-    .actions {
-      display: flex;
-      gap: 0.85rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.85rem 1.5rem;
-      border-radius: 0.75rem;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.98rem;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-    .btn:hover { transform: translateY(-1px); }
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-    }
-    .btn-primary:hover { background: var(--primary-hover); }
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-    .btn-secondary:hover { background: #293548; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 1rem;
-      margin: 2.25rem 0;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 0.9rem;
-      padding: 1.25rem;
-    }
-    .card h3 {
-      font-size: 1.05rem;
-      margin-bottom: 0.35rem;
-    }
-    .card p {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-    section.info {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 0.9rem;
-      padding: 1.5rem;
-      margin-bottom: 1.25rem;
-    }
-    section.info h2 {
-      font-size: 1.2rem;
-      margin-bottom: 0.85rem;
-    }
-    ul, ol {
-      padding-left: 1.25rem;
-      color: var(--muted);
-    }
-    li { margin-bottom: 0.4rem; }
-    code {
-      background: #0b1220;
-      color: var(--accent);
-      padding: 0.15rem 0.4rem;
-      border-radius: 0.35rem;
-      font-size: 0.88em;
-    }
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 2.5rem;
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <header>
-      <div class="badge">Android APK · v1.0.0</div>
-      <h1>FixItFast</h1>
-      <p class="subtitle">
-        On-demand home repair and maintenance app built with React Native &amp; Expo.
-        Book trusted technicians for plumbing, electrical, carpentry, and AC repair.
-      </p>
-      <div class="actions">
-        <a
-          class="btn btn-primary"
-          href="https://expo.dev/artifacts/eas/vgzBqE5hKivIwKtzHXVQo_iv5xksKzkL3PTqZJl8aLg.apk"
-          target="_blank"
-          rel="noopener"
-        >
-          Download Android APK
-        </a>
-        <a
-          class="btn btn-secondary"
-          href="https://expo.dev/accounts/lakmitha123/projects/fixitfast/builds/ef432feb-9866-4a43-9dc6-ab530fc0cbe2"
-          target="_blank"
-          rel="noopener"
-        >
-          EAS Build Details
-        </a>
-        <a
-          class="btn btn-secondary"
-          href="https://github.com/lakmitha-sri-v-t/test-01"
-          target="_blank"
-          rel="noopener"
-        >
-          Source Code
-        </a>
-      </div>
-    </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>FixItFast</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  </head>
 
-    <div class="grid">
-      <div class="card">
-        <h3>Plumbing</h3>
-        <p>Leak fixes, pipe repairs, and fixture installations with upfront pricing.</p>
-      </div>
-      <div class="card">
-        <h3>Electrical</h3>
-        <p>Wiring, switches, circuit checks, and safe appliance troubleshooting.</p>
-      </div>
-      <div class="card">
-        <h3>Carpentry</h3>
-        <p>Doors, cabinets, furniture assembly, and custom wood repairs.</p>
-      </div>
-      <div class="card">
-        <h3>AC Repair</h3>
-        <p>Cooling diagnostics, gas refilling, servicing, and maintenance.</p>
-      </div>
-    </div>
-
-    <section class="info">
-      <h2>How to Install on Android</h2>
-      <ol>
-        <li>Tap <strong>Download Android APK</strong> above on your Android device.</li>
-        <li>Open the downloaded <code>.apk</code> file.</li>
-        <li>If prompted, enable <em>Install from unknown sources</em> for your browser.</li>
-        <li>Complete installation and launch <strong>FixItFast</strong>.</li>
-      </ol>
-    </section>
-
-    <section class="info">
-      <h2>App Details</h2>
-      <ul>
-        <li><strong>Package ID:</strong> <code>com.fixitfast.homemanagement</code></li>
-        <li><strong>Version:</strong> <code>1.0.0</code> (Android versionCode <code>1</code>)</li>
-        <li><strong>Stack:</strong> React Native 0.76.9, Expo SDK 52, Firebase + AsyncStorage fallback</li>
-      </ul>
-    </section>
-
-    <footer>
-      FixItFast &middot; Built with React Native, Expo &amp; EAS Build
-    </footer>
-  </div>
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript>
+      You need to enable JavaScript to run this app.
+    </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="./_expo/static/js/web/AppEntry-93ba85081dba3985c533234ee21b2a5d.js" defer></script>
 </body>
 </html>
